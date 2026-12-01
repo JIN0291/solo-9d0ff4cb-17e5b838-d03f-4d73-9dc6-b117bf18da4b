@@ -9,6 +9,9 @@ services:
       # 核验开始前固定等待 2 秒，方便在 /docs 演示“核验期间换稿”。
       # 生产部署可改为 0。
       VERIFY_DELAY_SECONDS: "2"
+      # 设备下载每个分块后的额外等待（秒）。默认 0；演示“跨切换下载”时可设为
+      # 0.2，便于在文件传输途中触发上线/回退。生产部署保持 0。
+      DOWNLOAD_CHUNK_DELAY_SECONDS: "0"
       MAX_SOURCE_BYTES: "1048576"
       COMPILE_TIMEOUT: "120"
     volumes:
